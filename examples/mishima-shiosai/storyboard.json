@@ -1,0 +1,40 @@
+{
+  "slug": "mishima-shiosai",
+  "title": "三岛由纪夫《潮骚》—— 船上的生活与艰辛",
+  "cover_title": "潮騒",
+  "cover_author": "三島由紀夫",
+  "aspect_ratio": "16:9",
+  "endcard_bg": "black",
+  "endcard_seconds": 8.5,
+  "japanese_columns": [
+    "「俺はあの船の行方を知っている。",
+    "船の生活も、その艱難も、",
+    "みんな知っているんだ」"
+  ],
+  "japanese_attribution": "三島由紀夫『潮騒』",
+  "chinese_lines": [
+    "我知道那艘船要驶向哪里。",
+    "船上的生活，与其中的种种艰辛，我都知道。"
+  ],
+  "chinese_attribution": "—— 三島由紀夫『潮騒』",
+  "shots": [
+    {
+      "id": "shot_01",
+      "label": "Utajima Calm Sea Opening (歌岛静谧海面起幅)",
+      "duration_seconds": 5,
+      "prompt": "1950s Showa-era Japanese cinema style, 35mm Kodak film grain, 16:9 widescreen. Quiet wide shot from a rocky coastal cape of a remote Japanese island looking out over a vast, tranquil pale-blue sea and distant misty horizon in soft late-afternoon light. Gentle coastal swells lapping against dark volcanic rocks, faint silhouette of a distant ship far on the horizon representing the vast unknown world. Serene contemplative mood, natural gentle ocean waves and sea breeze audio only. No music, no dialogue, no text, no subtitles, no watermarks."
+    },
+    {
+      "id": "shot_02",
+      "label": "Utajima-maru Stormy Trial Flashback (暴风雨紧握救生索闪回)",
+      "duration_seconds": 5,
+      "prompt": "1950s Showa-era Japanese cinema style, 35mm Kodak film grain, 16:9 widescreen. Moody overcast stormy ocean scene on the pitching wooden deck of an old coastal cargo freighter. Close-up medium shot of a tanned young Japanese sailor's strong, calloused hands gripping a thick wet hemp hawser lifeline rope tightly as white sea spray and heavy rain lash across the deck. Deep slate-blue ocean swells in the background, dramatic natural storm light, visceral sense of hardship and endurance. Sound of crashing waves, howling wind, and creaking ship timber only. No music, no dialogue, no text, no subtitles, no watermarks."
+    },
+    {
+      "id": "shot_03",
+      "label": "Late Summer Dusk & White Freighter (晚夏黄昏新治与远方白船)",
+      "duration_seconds": 8,
+      "prompt": "1950s Showa-era Japanese cinema style, 35mm Kodak film grain, 16:9 widescreen. Late summer dusk on the rugged rocky coastline of a quiet Japanese island. Warm amber sunset fading into deep indigo twilight over a calm sea. A tanned young Japanese fisherman in a simple faded cotton work shirt stands in three-quarter back view on dark coastal rocks, glancing briefly down at his weathered palm before gazing calmly out toward the horizon. Far out at sea, a lone white cargo freighter glides steadily across the horizon trailing a long faint ribbon of smoke. Gentle sea breeze moving his hair and shirt, rhythmic shore waves, serene quiet confidence, slow steady camera hold at the end. Natural ocean waves and gentle evening wind audio only. No music, no dialogue, no text, no subtitles, no watermarks."
+    }
+  ]
+}
