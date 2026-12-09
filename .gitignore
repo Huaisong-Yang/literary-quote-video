@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+output/
+*.mp4
+skills/literary-quote-video/resources/fonts/*.ttf
+skills/literary-quote-video/resources/fonts/*.otf
